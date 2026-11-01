@@ -36,10 +36,6 @@ on early-init
     # Disable UFS clock scaling
     write /sys/bus/platform/devices/1d84000.ufshc/clkscale_enable 0
 
-   # Workarround for cache
-    rm /data/resource-cache
-    rm /data/system/package_cache
-
     # Wifi firmware reload path
     chown wifi wifi /sys/module/wlan/parameters/fwpath
 
