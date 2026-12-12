@@ -113,6 +113,7 @@ persist.vendor.dpmhalservice.enable=1
 drm.service.enabled=true
 
 # Display
+debug.renderengine.backend=skiavkthreaded
 debug.sf.auto_latch_unsignaled=0
 debug.sf.disable_client_composition_cache=0
 debug.sf.enable_gl_backpressure=0
